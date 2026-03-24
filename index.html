@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Experiment Redirect</title>
+    <script>
+      const rand = Math.random();
+      if (rand < 0.5) {
+        window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSf_F-HKl8AfcAPSZg1ADVqmDK99oC-BSA9oXjAAzR13MXVg2g/viewform?usp=dialog"; // Form A
+      } else {
+        window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSdiMxX9uzp_ppjpASgR4tUXfzreIW07fgWdjj2948Fwr6YKGQ/viewform?usp=dialog"; // Form B
+      }
+    </script>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+  </body>
+</html>
